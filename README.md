@@ -17,3 +17,8 @@ A retail analytics project using Pandas to clean and summarize transaction data.
 Open [index.html](index.html) for the responsive HTML/CSS project preview.
 
 Author: Lakshay Kumar · https://github.com/lakshaykumar20054-debug
+
+
+
+## Genuine public dataset (UCI Online Retail)
+Use `data/online_retail_sample_1000.csv` (1,000 source rows) for transaction, product, country and time analysis. The earlier `retail_store.csv` is a synthetic demo dataset, not genuine source data. Provenance and CC BY 4.0 attribution are in `DATA_SOURCE.md`. The original is from a UK online retailer, not a physical multi-store chain.
