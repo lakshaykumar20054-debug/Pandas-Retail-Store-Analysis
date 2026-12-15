@@ -1,7 +1,12 @@
-# Retail Transaction Analysis (Pandas)
+# Retail Store Analysis — Pandas
 
-**Dataset:** UCI Online Retail, https://archive.ics.uci.edu/dataset/352/online+retail (541,909 historical rows, CC BY 4.0). Download Online Retail.xlsx into data/.
+Dataset: UCI Online Retail (ID 352), https://archive.ics.uci.edu/dataset/352/online+retail, DOI https://doi.org/10.24432/C5BW33, CC BY 4.0. Historical transaction lines (2010–2011).
 
-The script checks data quality, separates cancellations, and exports monthly sales, country sales and product summaries. Revenue is quantity × unit price; source data has no cost/profit field.
+## Run
+```bash
+python -m pip install -r requirements.txt
+python prepare_data.py
+python analysis.py
+```
 
-Run project_artifacts/retail_transaction_analysis.py after installing pandas and openpyxl. Source workbook must be downloaded first.
+Exports clean sales lines, monthly sales, country sales, top products and data-quality counts under outputs/. Cancelled invoices and non-positive quantity/price lines are excluded from sales metrics. Revenue = Quantity × UnitPrice; no product cost is supplied, so profit is not calculated.
