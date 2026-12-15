@@ -1,0 +1,31 @@
+transaction_id,date,store,region,product,category,units_sold,unit_price,discount_pct
+7001,2026-01-01,Store-1,North,Tea,Grocery,1,35,0
+7002,2026-02-04,Store-2,South,Coffee,Beverages,6,76,5
+7003,2026-03-07,Store-3,East,Rice,Personal Care,11,117,10
+7004,2026-04-10,Store-4,West,Soap,Grocery,4,158,15
+7005,2026-05-13,Store-1,North,Oil,Beverages,9,199,0
+7006,2026-06-16,Store-2,South,Biscuits,Personal Care,2,240,5
+7007,2026-07-19,Store-3,East,Tea,Grocery,7,281,10
+7008,2026-08-22,Store-4,West,Coffee,Beverages,12,322,15
+7009,2026-09-25,Store-1,North,Rice,Personal Care,5,363,0
+7010,2026-10-01,Store-2,South,Soap,Grocery,10,404,5
+7011,2026-11-04,Store-3,East,Oil,Beverages,3,445,10
+7012,2026-12-07,Store-4,West,Biscuits,Personal Care,8,486,15
+7013,2026-01-10,Store-1,North,Tea,Grocery,1,527,0
+7014,2026-02-13,Store-2,South,Coffee,Beverages,6,568,5
+7015,2026-03-16,Store-3,East,Rice,Personal Care,11,609,10
+7016,2026-04-19,Store-4,West,Soap,Grocery,4,650,15
+7017,2026-05-22,Store-1,North,Oil,Beverages,9,691,0
+7018,2026-06-25,Store-2,South,Biscuits,Personal Care,2,732,5
+7019,2026-07-01,Store-3,East,Tea,Grocery,7,773,10
+7020,2026-08-04,Store-4,West,Coffee,Beverages,12,814,15
+7021,2026-09-07,Store-1,North,Rice,Personal Care,5,855,0
+7022,2026-10-10,Store-2,South,Soap,Grocery,10,896,5
+7023,2026-11-13,Store-3,East,Oil,Beverages,3,37,10
+7024,2026-12-16,Store-4,West,Biscuits,Personal Care,8,78,15
+7025,2026-01-19,Store-1,North,Tea,Grocery,1,119,0
+7026,2026-02-22,Store-2,South,Coffee,Beverages,6,160,5
+7027,2026-03-25,Store-3,East,Rice,Personal Care,11,201,10
+7028,2026-04-01,Store-4,West,Soap,Grocery,4,242,15
+7029,2026-05-04,Store-1,North,Oil,Beverages,9,283,0
+7030,2026-06-07,Store-2,South,Biscuits,Personal Care,2,324,5
